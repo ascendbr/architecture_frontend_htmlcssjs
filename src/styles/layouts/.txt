@@ -1,0 +1,1 @@
+Estilos que definem a estrutura principal das páginas do projeto.

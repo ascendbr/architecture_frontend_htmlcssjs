@@ -1,0 +1,1 @@
+Arquivos de fontes (WOFF2, TTF).
